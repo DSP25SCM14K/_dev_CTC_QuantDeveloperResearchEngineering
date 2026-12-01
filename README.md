@@ -8,12 +8,13 @@ Chicago Trading Company (CTC) is an options-focused proprietary trading and mark
 
 **Role scope.** The current role’s core responsibilities are partnering with quants and traders to define research questions; building and optimizing data pipelines, execution frameworks, and backtesting; productionizing prototypes with reproducibility and observability; owning shared dataset quality and timeliness; profiling numerical code; migrating to modern data platforms; and building model-evaluation tools. The posting asks for production-depth Python (NumPy, pandas, vectorization, profiling), working C++, statistics/probability/regression/time series, scaled pipelines, software design, and clear communication. Preferred experience includes options/trading, research platforms, cloud/HPC, Iceberg, high-volume capture, and C++ metaprogramming.
 
-**Résumé evidence.** The résumé provides direct evidence across the core and preferred criteria: production Python and C++, vectorized backtesting, Numba/pybind11 kernels, time-series/regression evaluation, reproducible workflows, Airflow, Spark/Kafka, Iceberg/Parquet on S3, Slurm/AWS Batch, options market making, and high-volume tick data. Outcomes include sixfold faster backtests, 40% lower compute cost, 12 research prototypes productionized without reproducibility defects, shared dataset SLOs of 99.9%, and three times more models evaluated weekly.
+**Résumé evidence.** The résumé provides direct evidence across the core and preferred criteria: production Python and C++, vectorised backtesting, Numba/pybind11 kernels, time-series and regression evaluation, reproducible workflows, Airflow, Spark, Iceberg/Parquet on S3, Slurm/AWS Batch, options market making, and high-volume tick data. Outcomes include 70% lower options backtest runtime, 4x faster pricing and Greeks code, 35% lower compute and storage cost, six research prototypes productionised without reproducibility defects, shared dataset delivery at 99.9% on-time, 3x faster model iteration, and 8B+ daily market-data messages captured with zero packet loss at Citadel.
 
 ## Sources
 
-- [CTC — Quant Developer, Research Engineering](https://www.chicagotrading.com/job/?gh_jid=4624603005)
+- [CTC — Quant Developer, Research Engineering (official job posting)](https://job-boards.greenhouse.io/chicagotrading/jobs/4624603005)
 - [CTC — Company overview](https://www.chicagotrading.com/our-company/)
+- [CTC — Technology and research engineering](https://www.chicagotrading.com/our-business/technology/)
 - [CTC — Options, research & technology FAQ](https://www.chicagotrading.com/faqs/)
 - [CTC — Open roles](https://www.chicagotrading.com/open-roles/)
 
